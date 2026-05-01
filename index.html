@@ -1,0 +1,529 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Free Guide: How to Earn Up to 16% Annual Returns in Tokenized Real Estate | Reental</title>
+  <meta name="description" content="Download the definitive guide to tokenized real estate investing. Learn how 38,000+ investors in 106 countries collect monthly rental income starting from €100.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fustat:wght@400;600;700;800&family=Montserrat:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --orange: #FCA311;
+      --orange-dark: #E3930F;
+      --orange-light: #FEF3D7;
+      --dark: #111827;
+      --mid: #374151;
+      --muted: #6B7280;
+      --white: #FFFFFF;
+      --cream: #FFFBF2;
+      --border: #E5E7EB;
+      --hero-gradient: linear-gradient(160deg, #FFFFFF 0%, #FEF3D7 55%, #FDDFAD 100%);
+    }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: 'Montserrat', sans-serif;
+      color: var(--dark);
+      background: var(--white);
+      line-height: 1.6;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* NAV */
+    nav {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,0.95);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(252,163,17,0.15);
+      padding: 0 40px;
+      height: 68px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .nav-logo img { height: 32px; display: block; }
+    .nav-right { display: flex; align-items: center; gap: 24px; }
+    .nav-link { font-family: 'Montserrat', sans-serif; font-size: 14px; font-weight: 600; color: var(--orange); text-decoration: none; }
+    .nav-cta { background: var(--orange); color: var(--dark); font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 14px; padding: 8px 20px; border-radius: 500px; text-decoration: none; transition: background 0.2s; }
+    .nav-cta:hover { background: var(--orange-dark); }
+
+    /* HERO */
+    .hero {
+      background: var(--hero-gradient);
+      min-height: calc(100vh - 68px);
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      align-items: center;
+      gap: 60px;
+      padding: 80px;
+      position: relative;
+      overflow: hidden;
+    }
+    .hero::before {
+      content: '';
+      position: absolute;
+      top: -100px; right: -100px;
+      width: 500px; height: 500px;
+      background: radial-gradient(circle, rgba(252,163,17,0.12) 0%, transparent 70%);
+      pointer-events: none;
+    }
+    .hero-content { position: relative; z-index: 2; }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--orange-light);
+      border: 1px solid rgba(252,163,17,0.3);
+      border-radius: 500px;
+      padding: 6px 16px;
+      font-size: 12px;
+      font-weight: 700;
+      color: var(--orange-dark);
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      margin-bottom: 28px;
+    }
+    .hero h1 {
+      font-family: 'Fustat', sans-serif;
+      font-weight: 800;
+      font-size: clamp(34px, 3.8vw, 54px);
+      line-height: 1.1;
+      color: var(--dark);
+      letter-spacing: -1px;
+      margin-bottom: 20px;
+    }
+    .hero h1 em { font-style: normal; color: var(--orange); }
+    .hero-sub { font-size: 17px; color: var(--mid); line-height: 1.7; margin-bottom: 36px; max-width: 520px; }
+
+    /* FORM */
+    .hero-form {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 32px;
+      box-shadow: 0 8px 40px rgba(17,24,39,0.10), 0 2px 8px rgba(252,163,17,0.1);
+      border: 1px solid rgba(252,163,17,0.15);
+      max-width: 480px;
+    }
+    .form-label { font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 18px; color: var(--dark); margin-bottom: 6px; display: block; }
+    .form-sublabel { font-size: 13px; color: var(--muted); margin-bottom: 20px; }
+    .form-group { margin-bottom: 14px; }
+    .form-group label { display: block; font-size: 12px; font-weight: 600; color: var(--mid); margin-bottom: 6px; text-transform: uppercase; letter-spacing: 0.5px; }
+    .form-group input { width: 100%; padding: 13px 18px; border: 1.5px solid var(--border); border-radius: 10px; font-family: 'Montserrat', sans-serif; font-size: 15px; color: var(--dark); background: #FAFAFA; transition: border-color 0.2s; outline: none; }
+    .form-group input:focus { border-color: var(--orange); background: var(--white); }
+    .form-submit { width: 100%; padding: 15px 24px; background: var(--orange); color: var(--dark); font-family: 'Fustat', sans-serif; font-weight: 800; font-size: 17px; border: none; border-radius: 500px; cursor: pointer; transition: background 0.2s, transform 0.1s; margin-top: 6px; }
+    .form-submit:hover { background: var(--orange-dark); transform: translateY(-1px); }
+    .form-privacy { font-size: 11px; color: var(--muted); text-align: center; margin-top: 12px; }
+
+    /* HERO VISUAL */
+    .hero-visual { position: relative; display: flex; flex-direction: column; gap: 16px; align-items: flex-end; }
+    .building-card { background: var(--white); border-radius: 20px; overflow: hidden; box-shadow: 0 20px 60px rgba(17,24,39,0.12); width: 100%; max-width: 420px; }
+    .building-img-wrap {
+      height: 220px;
+      background: linear-gradient(135deg, #2D3436 0%, #636e72 100%);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+      overflow: hidden;
+    }
+    .building-img-wrap::before {
+      content: '';
+      position: absolute;
+      inset: 0;
+      background: url('https://images.unsplash.com/photo-1545324418-cc1a3fa10c00?w=800&q=80') center/cover no-repeat;
+      opacity: 0.85;
+    }
+    .building-badge-img { position: absolute; top: 12px; left: 12px; background: var(--orange); color: var(--dark); font-family: 'Fustat', sans-serif; font-weight: 800; font-size: 13px; padding: 4px 12px; border-radius: 500px; }
+    .building-info { padding: 20px; }
+    .building-name { font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 16px; color: var(--dark); margin-bottom: 12px; }
+    .building-stats { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 12px; }
+    .bstat-label { font-size: 10px; color: var(--muted); text-transform: uppercase; letter-spacing: 0.5px; margin-bottom: 2px; }
+    .bstat-value { font-family: 'Fustat', sans-serif; font-weight: 800; font-size: 18px; color: var(--dark); }
+    .bstat-value.green { color: #16A34A; }
+    .building-cta { margin-top: 16px; width: 100%; padding: 11px; background: var(--orange); color: var(--dark); font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 14px; border: none; border-radius: 500px; cursor: pointer; text-align: center; }
+    .floating-chip { background: var(--white); border-radius: 12px; padding: 12px 18px; box-shadow: 0 4px 20px rgba(17,24,39,0.1); display: flex; align-items: center; gap: 10px; align-self: flex-start; }
+    .chip-icon { width: 36px; height: 36px; background: var(--orange-light); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 18px; }
+    .chip-text { font-size: 12px; color: var(--muted); }
+    .chip-num { font-family: 'Fustat', sans-serif; font-weight: 800; font-size: 18px; color: var(--dark); }
+
+    /* STATS BAR */
+    .stats-bar { background: var(--dark); padding: 36px 80px; display: grid; grid-template-columns: repeat(5, 1fr); gap: 0; }
+    .stat-item { text-align: center; padding: 0 20px; border-right: 1px solid rgba(255,255,255,0.1); }
+    .stat-item:last-child { border-right: none; }
+    .stat-num { font-family: 'Fustat', sans-serif; font-weight: 800; font-size: 32px; color: var(--orange); line-height: 1; margin-bottom: 6px; }
+    .stat-label { font-size: 12px; color: rgba(255,255,255,0.6); font-weight: 500; }
+
+    /* SECTIONS */
+    section { padding: 80px; }
+    .section-inner { max-width: 1100px; margin: 0 auto; }
+    .section-tag { display: inline-block; font-size: 11px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; color: var(--orange-dark); background: var(--orange-light); padding: 4px 14px; border-radius: 500px; margin-bottom: 16px; }
+    h2.section-title { font-family: 'Fustat', sans-serif; font-weight: 800; font-size: clamp(28px, 3vw, 42px); line-height: 1.15; color: var(--dark); letter-spacing: -0.5px; margin-bottom: 16px; }
+    .section-sub { font-size: 17px; color: var(--muted); max-width: 600px; line-height: 1.7; margin-bottom: 56px; }
+
+    /* GUIDE */
+    .guide-section { background: var(--cream); }
+    .guide-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 60px; align-items: center; }
+    .guide-cover { background: linear-gradient(145deg, var(--dark) 0%, #1F2937 100%); border-radius: 20px; padding: 48px 40px; text-align: center; box-shadow: 0 24px 60px rgba(17,24,39,0.2); position: relative; overflow: hidden; }
+    .guide-cover::before { content: ''; position: absolute; top: -60px; right: -60px; width: 200px; height: 200px; background: radial-gradient(circle, rgba(252,163,17,0.2) 0%, transparent 70%); }
+    .guide-cover-tag { display: inline-block; background: var(--orange); color: var(--dark); font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 11px; text-transform: uppercase; letter-spacing: 1px; padding: 4px 14px; border-radius: 500px; margin-bottom: 24px; }
+    .guide-cover-icon { font-size: 72px; margin-bottom: 20px; display: block; }
+    .guide-cover-title { font-family: 'Fustat', sans-serif; font-weight: 800; font-size: 22px; color: var(--white); line-height: 1.3; margin-bottom: 8px; }
+    .guide-cover-sub { font-size: 13px; color: rgba(255,255,255,0.5); }
+    .guide-items { display: flex; flex-direction: column; gap: 20px; }
+    .guide-item { display: flex; gap: 16px; align-items: flex-start; padding: 20px; background: var(--white); border-radius: 14px; border: 1px solid var(--border); transition: border-color 0.2s, box-shadow 0.2s; }
+    .guide-item:hover { border-color: var(--orange); box-shadow: 0 4px 20px rgba(252,163,17,0.1); }
+    .guide-item-icon { width: 44px; height: 44px; background: var(--orange-light); border-radius: 12px; display: flex; align-items: center; justify-content: center; font-size: 22px; flex-shrink: 0; }
+    .guide-item-title { font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 15px; color: var(--dark); margin-bottom: 4px; }
+    .guide-item-desc { font-size: 13px; color: var(--muted); line-height: 1.5; }
+
+    /* STEPS */
+    .steps-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 32px; margin-top: 8px; }
+    .step-card { background: var(--white); border: 1px solid var(--border); border-radius: 20px; padding: 32px 28px; position: relative; transition: border-color 0.2s, box-shadow 0.2s; }
+    .step-card:hover { border-color: var(--orange); box-shadow: 0 8px 32px rgba(252,163,17,0.12); }
+    .step-num { font-family: 'Fustat', sans-serif; font-weight: 800; font-size: 48px; color: rgba(252,163,17,0.15); line-height: 1; margin-bottom: 16px; }
+    .step-icon { font-size: 32px; margin-bottom: 16px; display: block; }
+    .step-title { font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 18px; color: var(--dark); margin-bottom: 10px; }
+    .step-desc { font-size: 14px; color: var(--muted); line-height: 1.6; }
+
+    /* PROOF */
+    .proof-section { background: var(--cream); }
+    .proof-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 48px; align-items: center; }
+    .trustpilot-box { background: var(--white); border-radius: 20px; padding: 40px; border: 1px solid var(--border); text-align: center; }
+    .tp-score { font-family: 'Fustat', sans-serif; font-weight: 800; font-size: 64px; color: var(--dark); line-height: 1; }
+    .tp-label { font-size: 14px; color: var(--muted); margin-bottom: 16px; }
+    .tp-stars { font-size: 36px; margin-bottom: 8px; }
+    .tp-reviews { font-size: 13px; color: var(--muted); }
+    .tp-name { font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 20px; color: #00B67A; margin-top: 16px; }
+    .press-title { font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 14px; color: var(--muted); text-transform: uppercase; letter-spacing: 2px; margin-bottom: 24px; }
+    .press-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+    .press-item { background: var(--white); border: 1px solid var(--border); border-radius: 10px; padding: 12px 16px; text-align: center; font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 13px; color: var(--mid); }
+
+    /* FINAL CTA */
+    .final-cta { background: var(--hero-gradient); text-align: center; }
+    .cta-form { max-width: 480px; margin: 40px auto 0; display: flex; gap: 12px; }
+    .cta-form input { flex: 1; padding: 15px 20px; border: 1.5px solid var(--border); border-radius: 500px; font-family: 'Montserrat', sans-serif; font-size: 15px; color: var(--dark); outline: none; background: var(--white); transition: border-color 0.2s; }
+    .cta-form input:focus { border-color: var(--orange); }
+    .cta-form button { padding: 15px 28px; background: var(--orange); color: var(--dark); font-family: 'Fustat', sans-serif; font-weight: 800; font-size: 15px; border: none; border-radius: 500px; cursor: pointer; white-space: nowrap; transition: background 0.2s; }
+    .cta-form button:hover { background: var(--orange-dark); }
+    .cta-privacy { font-size: 12px; color: var(--muted); margin-top: 14px; }
+
+    /* SUCCESS */
+    .success-msg { display: none; background: #F0FDF4; border: 1px solid #86EFAC; border-radius: 14px; padding: 24px; text-align: center; margin-top: 12px; }
+    .success-msg.show { display: block; }
+    .success-icon { font-size: 40px; margin-bottom: 8px; }
+    .success-title { font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 18px; color: #15803D; margin-bottom: 6px; }
+    .success-sub { font-size: 14px; color: #16A34A; }
+
+    /* FOOTER */
+    footer { background: var(--dark); padding: 40px 80px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 20px; }
+    footer img { height: 28px; filter: brightness(0) invert(1); opacity: 0.8; }
+    .footer-disclaimer { font-size: 11px; color: rgba(255,255,255,0.35); max-width: 600px; line-height: 1.6; }
+    .footer-links { display: flex; gap: 20px; }
+    .footer-links a { font-size: 12px; color: rgba(255,255,255,0.4); text-decoration: none; }
+    .footer-links a:hover { color: var(--orange); }
+
+    /* RESPONSIVE */
+    @media (max-width: 960px) {
+      nav { padding: 0 24px; }
+      .hero { grid-template-columns: 1fr; padding: 48px 24px; min-height: auto; gap: 40px; }
+      .hero-visual { align-items: center; }
+      .building-card { max-width: 100%; }
+      .stats-bar { grid-template-columns: repeat(3, 1fr); padding: 32px 24px; gap: 16px; }
+      .stat-item { border-right: none; padding: 0; }
+      section { padding: 56px 24px; }
+      .guide-grid { grid-template-columns: 1fr; }
+      .steps-grid { grid-template-columns: 1fr; }
+      .proof-grid { grid-template-columns: 1fr; }
+      .cta-form { flex-direction: column; }
+      footer { padding: 32px 24px; flex-direction: column; align-items: flex-start; }
+    }
+    @media (max-width: 480px) {
+      .stats-bar { grid-template-columns: repeat(2, 1fr); }
+      .nav-cta { display: none; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="https://www.reental.co/en" class="nav-logo" target="_blank">
+    <img src="https://cdn.prod.website-files.com/64883b1804f368bf8575ed2e/68efe9581561a6d3fae5472b_LOGO%20HORIZONTAL.svg" alt="Reental">
+  </a>
+  <div class="nav-right">
+    <a href="https://app.reental.co/en" class="nav-link">Log In</a>
+    <a href="#guide" class="nav-cta">Get the free guide</a>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero" id="guide">
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span>📘</span> Free Guide 2026
+    </div>
+    <h1>Earn Up to <em>16% Annual Returns</em> in Real Estate From Just €100</h1>
+    <p class="hero-sub">Over 38,000 investors in 106 countries already collect monthly rental income with no mortgage, no bank minimums, and no property management. Download this free guide and see exactly how it works.</p>
+
+    <div class="hero-form">
+      <span class="form-label">Download the free guide</span>
+      <p class="form-sublabel">Get it straight to your inbox. No spam, no commitment.</p>
+      <form id="heroForm" onsubmit="handleSubmit(event, 'heroSuccess')">
+        <div class="form-group">
+          <label for="nameHero">Your name</label>
+          <input type="text" id="nameHero" placeholder="What's your name?" required>
+        </div>
+        <div class="form-group">
+          <label for="emailHero">Your email</label>
+          <input type="email" id="emailHero" placeholder="you@email.com" required>
+        </div>
+        <button type="submit" class="form-submit">📘 Download the Free Guide</button>
+      </form>
+      <div class="success-msg" id="heroSuccess">
+        <div class="success-icon">✅</div>
+        <div class="success-title">Guide on its way</div>
+        <div class="success-sub">Check your inbox in the next few minutes.</div>
+      </div>
+      <p class="form-privacy">🔒 Your information is private and secure. No spam.</p>
+    </div>
+  </div>
+
+  <div class="hero-visual">
+    <div class="floating-chip">
+      <div class="chip-icon">🌍</div>
+      <div>
+        <div class="chip-num">106</div>
+        <div class="chip-text">countries represented</div>
+      </div>
+    </div>
+    <div class="building-card">
+      <div class="building-img-wrap">
+        <div class="building-badge-img">13% annual return</div>
+      </div>
+      <div class="building-info">
+        <div class="building-name">Levante 2 - Valencia, Spain</div>
+        <div class="building-stats">
+          <div>
+            <div class="bstat-label">Return</div>
+            <div class="bstat-value green">13%</div>
+          </div>
+          <div>
+            <div class="bstat-label">Capital</div>
+            <div class="bstat-value">€2.49M</div>
+          </div>
+          <div>
+            <div class="bstat-label">Dividend</div>
+            <div class="bstat-value">Monthly</div>
+          </div>
+        </div>
+        <div class="building-cta">Available on the platform</div>
+      </div>
+    </div>
+    <div class="floating-chip">
+      <div class="chip-icon">📈</div>
+      <div>
+        <div class="chip-num">16.5%</div>
+        <div class="chip-text">avg. annual return on closed projects</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAR -->
+<div class="stats-bar">
+  <div class="stat-item">
+    <div class="stat-num">38,121</div>
+    <div class="stat-label">active investors</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">106</div>
+    <div class="stat-label">countries</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">112</div>
+    <div class="stat-label">tokenized projects</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">+$100M</div>
+    <div class="stat-label">in tokenized assets</div>
+  </div>
+  <div class="stat-item">
+    <div class="stat-num">16.5%</div>
+    <div class="stat-label">avg. annual return</div>
+  </div>
+</div>
+
+<!-- GUIDE SECTION -->
+<section class="guide-section">
+  <div class="section-inner">
+    <div class="guide-grid">
+      <div>
+        <div class="section-tag">What you get</div>
+        <h2 class="section-title">What you will find inside this guide</h2>
+        <p class="section-sub">Everything you need to start investing in tokenized real estate, explained clearly and backed by real data from closed projects.</p>
+        <div class="guide-items">
+          <div class="guide-item">
+            <div class="guide-item-icon">🏠</div>
+            <div>
+              <div class="guide-item-title">How real estate tokenization actually works</div>
+              <div class="guide-item-desc">What a token is, how it represents fractional ownership in a real property, and why it is legally equivalent to being a partial owner.</div>
+            </div>
+          </div>
+          <div class="guide-item">
+            <div class="guide-item-icon">📊</div>
+            <div>
+              <div class="guide-item-title">Real return data from closed projects</div>
+              <div class="guide-item-desc">Actual results from investors in Spain, Mexico, Argentina, and the US. No projections. No hypotheticals. Real numbers from real projects.</div>
+            </div>
+          </div>
+          <div class="guide-item">
+            <div class="guide-item-icon">⚖️</div>
+            <div>
+              <div class="guide-item-title">Regulatory framework and legal protection</div>
+              <div class="guide-item-desc">How Reental operates under Spain (CNMV) and US (Reg D 506(c) / Reg S) regulations, and why that protects you as an investor in a space full of unregulated alternatives.</div>
+            </div>
+          </div>
+          <div class="guide-item">
+            <div class="guide-item-icon">🚀</div>
+            <div>
+              <div class="guide-item-title">How to make your first investment in under 24 hours</div>
+              <div class="guide-item-desc">Step by step from registration to your first token, with the criteria to choose the project that best fits your profile and capital.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div>
+        <div class="guide-cover">
+          <div class="guide-cover-tag">Free Guide 2026</div>
+          <span class="guide-cover-icon">📘</span>
+          <div class="guide-cover-title">The Tokenized Real Estate Investor Guide 2026</div>
+          <div class="guide-cover-sub">How to Earn 14% Annual Returns Without Buying, Managing, or Mortgaging a Property</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- HOW IT WORKS -->
+<section>
+  <div class="section-inner">
+    <div class="section-tag">The process</div>
+    <h2 class="section-title">How it works in 3 steps</h2>
+    <p class="section-sub">No banks. No property management. No impossible minimums. Just choose, invest, and collect.</p>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-num">01</div>
+        <span class="step-icon">📋</span>
+        <div class="step-title">Register and verify your identity</div>
+        <div class="step-desc">The KYC/AML process takes minutes from your phone. Once verified, you have full access to all available projects across 5 countries.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">02</div>
+        <span class="step-icon">🏘️</span>
+        <div class="step-title">Choose a project and buy your tokens</div>
+        <div class="step-desc">Select from projects in Spain, the US, Mexico, Argentina, and the Dominican Republic. From just €100. Each token represents a real fractional ownership stake in the property.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-num">03</div>
+        <span class="step-icon">💸</span>
+        <div class="step-title">Collect monthly returns in USDT</div>
+        <div class="step-desc">Every month you receive dividends proportional to your stake directly to your wallet. When the project closes, you receive your share of the capital gain.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROOF -->
+<section class="proof-section">
+  <div class="section-inner">
+    <div class="section-tag">Trust</div>
+    <h2 class="section-title">Over 38,000 investors already trust Reental</h2>
+    <div class="proof-grid">
+      <div class="trustpilot-box">
+        <div class="tp-stars">⭐⭐⭐⭐⭐</div>
+        <div class="tp-score">4.7</div>
+        <div class="tp-label">out of 5</div>
+        <div class="tp-name">Trustpilot</div>
+        <div class="tp-reviews">Based on 544+ verified reviews</div>
+      </div>
+      <div>
+        <div class="press-title">Reental in the press</div>
+        <div class="press-grid">
+          <div class="press-item">Forbes</div>
+          <div class="press-item">La Vanguardia</div>
+          <div class="press-item">El Mundo</div>
+          <div class="press-item">Expansion</div>
+          <div class="press-item">El Pais</div>
+          <div class="press-item">Infobae</div>
+        </div>
+        <div style="margin-top: 28px; padding: 20px; background: var(--white); border-radius: 14px; border: 1px solid var(--border);">
+          <p style="font-size: 14px; color: var(--mid); line-height: 1.7; font-style: italic;">"We are facing a reality of real-world asset tokenization exceeding $24 billion, with global institutional backing that is no longer a promise. It is a fact."</p>
+          <p style="margin-top: 12px; font-family: 'Fustat', sans-serif; font-weight: 700; font-size: 13px; color: var(--dark);">Fernando Ors, President Americas, Reental</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FINAL CTA -->
+<section class="final-cta">
+  <div class="section-inner" style="text-align: center;">
+    <div class="section-tag">Start today</div>
+    <h2 class="section-title">Download the free guide and start earning returns</h2>
+    <p class="section-sub" style="margin: 0 auto 0;">No commitment. No credit card. Just your email and the guide arrives in seconds.</p>
+    <div class="cta-form">
+      <input type="email" id="ctaEmail" placeholder="you@email.com" required>
+      <button onclick="handleCtaSubmit()">Download now</button>
+    </div>
+    <div class="success-msg" id="ctaSuccess" style="max-width: 400px; margin: 16px auto 0;">
+      <div class="success-icon">✅</div>
+      <div class="success-title">Check your inbox</div>
+      <div class="success-sub">The guide is on its way.</div>
+    </div>
+    <p class="cta-privacy">🔒 No spam. Your information is private and secure.</p>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <img src="https://cdn.prod.website-files.com/64883b1804f368bf8575ed2e/68efe9581561a6d3fae5472b_LOGO%20HORIZONTAL.svg" alt="Reental">
+  <p class="footer-disclaimer">Investing in financial products may entail risks such as not obtaining the desired return, lack of liquidity, or total/partial loss of capital invested. Carefully read the whitepaper for each project before investing. Reental operates under U.S. regulatory frameworks (Reg D 506(c) / Reg S) and Spain (CNMV).</p>
+  <div class="footer-links">
+    <a href="https://www.reental.co/en" target="_blank">Website</a>
+    <a href="https://www.reental.co/en/faqs" target="_blank">FAQs</a>
+    <a href="https://app.reental.co/en" target="_blank">Log In</a>
+  </div>
+</footer>
+
+<script>
+  function handleSubmit(e, successId) {
+    e.preventDefault();
+    const form = e.target;
+    form.style.display = 'none';
+    document.getElementById(successId).classList.add('show');
+  }
+
+  function handleCtaSubmit() {
+    const email = document.getElementById('ctaEmail').value;
+    if (!email || !email.includes('@')) { alert('Please enter a valid email address.'); return; }
+    document.querySelector('.cta-form').style.display = 'none';
+    document.getElementById('ctaSuccess').classList.add('show');
+  }
+
+  document.querySelectorAll('a[href="#guide"]').forEach(a => {
+    a.addEventListener('click', e => {
+      e.preventDefault();
+      document.getElementById('guide').scrollIntoView({ behavior: 'smooth' });
+      setTimeout(() => document.getElementById('nameHero')?.focus(), 600);
+    });
+  });
+</script>
+</body>
+</html>
